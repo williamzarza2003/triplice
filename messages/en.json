@@ -1,7 +1,7 @@
 {
   "meta": {
-    "titulo": "Tríplice · Three border markets, one store",
-    "descripcion": "Marketplace for Paraguay, Brazil and Argentina: prices in your currency, stores from Ciudad del Este, Foz do Iguaçu and Puerto Iguazú, and reviews from local buyers.",
+    "titulo": "Tríplice · Border stores, prices in your currency",
+    "descripcion": "A demo store with shops from Ciudad del Este, Foz do Iguaçu and Puerto Iguazú. You see each price in guaraníes, reais, pesos or dollars, with your country’s tax.",
     "buscar": "Search products",
     "resultadosPara": "{q}: search results"
   },
@@ -68,7 +68,7 @@
     "cancelar": "Cancel",
     "guardar": "Show prices for this region",
     "monedaDe": "Prices in {moneda}",
-    "sinImpuestos": "For now prices are shown before tax. Each country's taxes come in the next stage of the project.",
+    "sinImpuestos": "Prices include the tax of the country you choose (a rough simulation). In International there are no local taxes.",
     "monedas": {
       "PYG": "Guaraní (₲)",
       "BRL": "Real (R$)",
@@ -98,8 +98,8 @@
     "ultimas": "Only {n} left"
   },
   "inicio": {
-    "titulo": "Three border markets, one store.",
-    "bajada": "Stores from Ciudad del Este, Foz do Iguaçu and Puerto Iguazú. Prices in your currency and reviews from people who live here.",
+    "titulo": "Border stores, prices in your currency.",
+    "bajada": "Shops in Ciudad del Este, Foz and Puerto Iguazú, with reviews from people who bought there.",
     "comprasDesde": "Shopping from",
     "comprarDesde": "Shop from",
     "ofertaDelDia": "Today's biggest deal",
@@ -114,16 +114,16 @@
     "verCerca": "See more",
     "novedades": "Just arrived",
     "verNovedades": "See what's new",
-    "tiendas": "Border stores",
+    "tiendas": "The stores",
     "ventas": "{n} sales this year",
     "recomienda": "Reputation {n}%",
-    "confianza": "Why shop on Tríplice",
-    "confianza1Titulo": "Many stores, one product",
-    "confianza1": "Compare each seller's price, rating and delivery time on the same page.",
-    "confianza2Titulo": "In your currency, no math",
-    "confianza2": "See guaraníes, reais, pesos or dollars at today's rate. Change it at the top anytime.",
-    "confianza3Titulo": "Reviews from the region",
-    "confianza3": "Written by buyers from all three countries, in their own language. Verified purchases carry a badge."
+    "confianza": "How it works",
+    "confianza1Titulo": "Compare stores",
+    "confianza1": "On each product page you see the price, rating and delivery time of each store.",
+    "confianza2Titulo": "Price in your currency",
+    "confianza2": "Guaraníes, reais, pesos or dollars, at today’s rate. You change the currency at the top.",
+    "confianza3Titulo": "Reviews from buyers",
+    "confianza3": "Each review is shown in the language it was written in. Verified purchases have a badge."
   },
   "buscar": {
     "titulo": "Results",
@@ -299,7 +299,7 @@
     "horas": "{n, plural, one {# hour} other {# hours}}"
   },
   "pie": {
-    "lema": "Three border markets, one store.",
+    "lema": "Made in Ciudad del Este.",
     "comprar": "Shop",
     "categorias": "Categories",
     "proyecto": "The project",
@@ -311,8 +311,8 @@
     "vender": "Seller dashboard"
   },
   "error": {
-    "titulo": "Something went wrong on our side",
-    "texto": "We couldn't load this page. Try again in a few seconds; if it keeps failing, go back home.",
+    "titulo": "We couldn’t load this page",
+    "texto": "Try again in a few seconds. If it still fails, go back to the home page.",
     "reintentar": "Try again",
     "noEncontradoTitulo": "We couldn't find that page",
     "noEncontradoTexto": "The link may be mistyped or the product is no longer sold. Search for what you need or go back home.",
@@ -586,12 +586,12 @@
     },
     "entrar": {
       "titulo": "Sign in to your account",
-      "porque1": "Your orders, step by step",
-      "porque1Texto": "From the store to your door or the counter, with a PDF receipt.",
-      "porque2": "Hassle-free returns",
-      "porque2Texto": "Up to 7 days after delivery, right from the order.",
-      "porque3": "Your review counts",
-      "porque3Texto": "Only buyers can review, which is why Tríplice reviews are useful.",
+      "porque1": "Follow your orders",
+      "porque1Texto": "See what step each order is at and download the receipt.",
+      "porque2": "Ask for a return",
+      "porque2Texto": "Up to 7 days after you get it, from the same order.",
+      "porque3": "Review what you bought",
+      "porque3Texto": "Only people who bought the product and received it can review it.",
       "demoTitulo": "Sign in with the test account",
       "demoPersona": "Hernandarias · 4 orders",
       "demoTexto": "It has an order delivered 3 days ago (to review and request a return), one on its way, one just confirmed and two saved addresses.",
@@ -833,10 +833,10 @@
       "consejoTitulo": "What would raise your number the most",
       "consejos": {
         "opiniones": "Read the 1 to 3 star reviews: it is almost always the same complaint.",
-        "a_tiempo": "Promise the preparation time you can actually keep: a slightly longer, kept promise beats a short, broken one.",
+        "a_tiempo": "Promise a preparation time you can really meet. A longer time that you meet scores better than a short one that is late.",
         "devoluciones": "Test items before handing them over and show what is in the box in your photos.",
         "respondidas": "Answer the pending questions: every one counts.",
-        "respuesta": "Answer questions within the first hour: for a shopper it is the difference between buying from you or leaving."
+        "respuesta": "Answer within the first hour: up to 1 hour scores 100, then it goes down."
       }
     },
     "productos": {
@@ -1094,7 +1094,7 @@
       "volver": "Back to my account"
     },
     "resumen": {
-      "titulo": "Waiting on your decision",
+      "titulo": "How the site is doing today",
       "bajada": "{fecha} · {n, plural, one {# thing to review} other {# things to review}}.",
       "bajadaNada": "{fecha} · Nothing pending: you're all caught up.",
       "pendiente": "To review",
@@ -1681,7 +1681,7 @@
     "dejarDeCompartir": "Stop sharing",
     "otroEnlace": "Make a new link (the current one stops working)",
     "compartidaNota": "Whoever opens it sees the list name, the products at today’s price and your short name (as on your reviews). They don’t see your email and can’t change anything.",
-    "compartirNota": "A link that can’t be guessed is created. Whoever opens it sees the list without being able to change it, with your short name (as on your reviews). You can stop sharing whenever you want.",
+    "compartirNota": "We create a long link that is hard to guess. Whoever opens it sees the list but can’t change it, with your short name (as on your reviews). You can stop sharing it anytime.",
     "compartirBoton": "Create a link to share",
     "renombrar": "Rename",
     "nombreEtiqueta": "List name",

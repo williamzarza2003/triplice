@@ -1,7 +1,7 @@
 {
   "meta": {
-    "titulo": "Tríplice · Os três mercados da fronteira, numa loja só",
-    "descripcion": "Marketplace do Paraguai, Brasil e Argentina: preços na sua moeda, lojas de Ciudad del Este, Foz do Iguaçu e Puerto Iguazú, e avaliações de compradores da região.",
+    "titulo": "Tríplice · Lojas da fronteira, preços na sua moeda",
+    "descripcion": "Loja de demonstração com vendedores de Ciudad del Este, Foz do Iguaçu e Puerto Iguazú. Você vê cada preço em guaranis, reais, pesos ou dólares, com o imposto do seu país.",
     "buscar": "Buscar produtos",
     "resultadosPara": "{q}: resultados da busca"
   },
@@ -68,7 +68,7 @@
     "cancelar": "Cancelar",
     "guardar": "Ver preços nesta região",
     "monedaDe": "Preços em {moneda}",
-    "sinImpuestos": "Por enquanto os preços aparecem sem impostos. Os de cada país entram na próxima etapa do projeto.",
+    "sinImpuestos": "Os preços incluem o imposto do país que você escolher (é uma simulação aproximada). Em Internacional, sem impostos locais.",
     "monedas": {
       "PYG": "Guarani (₲)",
       "BRL": "Real (R$)",
@@ -98,8 +98,8 @@
     "ultimas": "Últimas {n}"
   },
   "inicio": {
-    "titulo": "Os três mercados da fronteira, numa loja só.",
-    "bajada": "Lojas de Ciudad del Este, Foz do Iguaçu e Puerto Iguazú. Preços na sua moeda e avaliações de gente daqui.",
+    "titulo": "Lojas da fronteira, preços na sua moeda.",
+    "bajada": "Comércios de Ciudad del Este, Foz e Puerto Iguazú, com avaliações de quem já comprou.",
     "comprasDesde": "Você compra do(a)",
     "comprarDesde": "Comprar do(a)",
     "ofertaDelDia": "A maior oferta de hoje",
@@ -114,16 +114,16 @@
     "verCerca": "Ver mais",
     "novedades": "Recém-chegados",
     "verNovedades": "Ver novidades",
-    "tiendas": "Lojas da fronteira",
+    "tiendas": "As lojas",
     "ventas": "{n} vendas no ano",
     "recomienda": "Reputação {n}%",
-    "confianza": "Por que comprar na Tríplice",
-    "confianza1Titulo": "Várias lojas, um produto",
-    "confianza1": "Compare preço, reputação e prazo de entrega de cada vendedor na mesma página.",
-    "confianza2Titulo": "Na sua moeda, sem contas",
-    "confianza2": "Veja guaranis, reais, pesos ou dólares com a cotação do dia. Mude lá em cima quando quiser.",
-    "confianza3Titulo": "Avaliações da região",
-    "confianza3": "Escritas por compradores dos três países, no idioma deles. As de compra verificada têm selo."
+    "confianza": "Como funciona",
+    "confianza1Titulo": "Compare lojas",
+    "confianza1": "Na página de cada produto você vê o preço, a reputação e a entrega de cada loja.",
+    "confianza2Titulo": "Preço na sua moeda",
+    "confianza2": "Guaranis, reais, pesos ou dólares, com a cotação do dia. Você troca a moeda lá em cima.",
+    "confianza3Titulo": "Avaliações de compradores",
+    "confianza3": "Cada uma aparece no idioma em que foi escrita. As de compra verificada têm um selo."
   },
   "buscar": {
     "titulo": "Resultados",
@@ -299,7 +299,7 @@
     "horas": "{n, plural, one {# hora} other {# horas}}"
   },
   "pie": {
-    "lema": "Os três mercados da fronteira, numa loja só.",
+    "lema": "Feito em Ciudad del Este.",
     "comprar": "Comprar",
     "categorias": "Categorias",
     "proyecto": "O projeto",
@@ -311,8 +311,8 @@
     "vender": "Painel do vendedor"
   },
   "error": {
-    "titulo": "Algo deu errado do nosso lado",
-    "texto": "Não conseguimos carregar esta página. Tente de novo em alguns segundos; se continuar, volte ao início.",
+    "titulo": "Não conseguimos carregar esta página",
+    "texto": "Tente de novo em alguns segundos. Se continuar igual, volte ao início.",
     "reintentar": "Tentar de novo",
     "noEncontradoTitulo": "Não encontramos essa página",
     "noEncontradoTexto": "O link pode estar errado ou o produto não está mais à venda. Busque o que precisa ou volte ao início.",
@@ -586,12 +586,12 @@
     },
     "entrar": {
       "titulo": "Entre na sua conta",
-      "porque1": "Seus pedidos, passo a passo",
-      "porque1Texto": "Da loja até sua casa ou o balcão, com o comprovante em PDF.",
-      "porque2": "Devolução sem complicação",
+      "porque1": "Acompanhe seus pedidos",
+      "porque1Texto": "Você vê em que etapa está cada um e baixa o comprovante.",
+      "porque2": "Peça uma devolução",
       "porque2Texto": "Até 7 dias depois de receber, pelo próprio pedido.",
-      "porque3": "Sua avaliação vale",
-      "porque3Texto": "Só avalia quem comprou: por isso as avaliações da Tríplice ajudam.",
+      "porque3": "Avalie o que você comprou",
+      "porque3Texto": "Só pode avaliar quem comprou o produto e já recebeu.",
       "demoTitulo": "Entre com a conta de teste",
       "demoPersona": "Hernandarias · 4 pedidos",
       "demoTexto": "Tem um pedido entregue há 3 dias (para avaliar e pedir devolução), um a caminho, um recém-confirmado e dois endereços salvos.",
@@ -836,7 +836,7 @@
         "a_tiempo": "Prometa as horas de preparo que você realmente cumpre: um prazo um pouco maior e cumprido vale mais que um curto e atrasado.",
         "devoluciones": "Teste os aparelhos antes de entregar e mostre nas fotos o que vem na caixa.",
         "respondidas": "Responda as perguntas pendentes: cada uma conta.",
-        "respuesta": "Responda as perguntas na primeira hora: para o comprador é a diferença entre comprar com você ou ir embora."
+        "respuesta": "Responda na primeira hora: até 1 hora vale 100 e depois cai."
       }
     },
     "productos": {
@@ -1094,7 +1094,7 @@
       "volver": "Voltar para minha conta"
     },
     "resumen": {
-      "titulo": "O que espera a sua decisão",
+      "titulo": "Como está o site hoje",
       "bajada": "{fecha} · {n, plural, one {há # item para revisar} other {há # itens para revisar}}.",
       "bajadaNada": "{fecha} · Nada pendente: está tudo em dia.",
       "pendiente": "Para revisar",

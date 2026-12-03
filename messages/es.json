@@ -1,7 +1,7 @@
 {
   "meta": {
-    "titulo": "Tríplice · Los tres mercados de la frontera, en una sola tienda",
-    "descripcion": "Marketplace de Paraguay, Brasil y Argentina: precios en tu moneda, tiendas de Ciudad del Este, Foz do Iguaçu y Puerto Iguazú, y opiniones de compradores de la región.",
+    "titulo": "Tríplice · Tiendas de la frontera, precios en tu moneda",
+    "descripcion": "Tienda de prueba con locales de Ciudad del Este, Foz do Iguaçu y Puerto Iguazú. Ves cada precio en guaraníes, reales, pesos o dólares, con el impuesto de tu país.",
     "buscar": "Buscar productos",
     "resultadosPara": "{q}: resultados de búsqueda"
   },
@@ -68,7 +68,7 @@
     "cancelar": "Cancelar",
     "guardar": "Ver precios en esta región",
     "monedaDe": "Precios en {moneda}",
-    "sinImpuestos": "Por ahora los precios se muestran sin impuestos. Los de cada país se suman en la próxima etapa del proyecto.",
+    "sinImpuestos": "Los precios incluyen el impuesto del país que elijas (es una simulación aproximada). En Internacional van sin impuestos locales.",
     "monedas": {
       "PYG": "Guaraní (₲)",
       "BRL": "Real (R$)",
@@ -98,8 +98,8 @@
     "ultimas": "Últimas {n}"
   },
   "inicio": {
-    "titulo": "Los tres mercados de la frontera, en una sola tienda.",
-    "bajada": "Tiendas de Ciudad del Este, Foz do Iguaçu y Puerto Iguazú. Precios en tu moneda y opiniones de gente de acá.",
+    "titulo": "Tiendas de la frontera, precios en tu moneda.",
+    "bajada": "Locales de Ciudad del Este, Foz y Puerto Iguazú, con opiniones de gente que ya compró.",
     "comprasDesde": "Comprás desde",
     "comprarDesde": "Comprar desde",
     "ofertaDelDia": "La oferta más grande de hoy",
@@ -114,16 +114,16 @@
     "verCerca": "Ver más",
     "novedades": "Recién llegados",
     "verNovedades": "Ver novedades",
-    "tiendas": "Tiendas de la frontera",
+    "tiendas": "Las tiendas",
     "ventas": "{n} ventas en el año",
     "recomienda": "Reputación {n} %",
-    "confianza": "Por qué comprar en Tríplice",
-    "confianza1Titulo": "Varias tiendas, un producto",
-    "confianza1": "Comparás el precio, la reputación y el tiempo de entrega de cada vendedor en la misma ficha.",
-    "confianza2Titulo": "En tu moneda, sin cuentas",
-    "confianza2": "Ves guaraníes, reales, pesos o dólares con la cotización del día. Cambiala arriba cuando quieras.",
-    "confianza3Titulo": "Opiniones de la región",
-    "confianza3": "Las escriben compradores de los tres países, en su idioma. Las de compra verificada llevan sello."
+    "confianza": "Cómo funciona",
+    "confianza1Titulo": "Comparás tiendas",
+    "confianza1": "En la ficha de cada producto ves el precio, la reputación y la entrega de cada tienda.",
+    "confianza2Titulo": "Precio en tu moneda",
+    "confianza2": "Guaraníes, reales, pesos o dólares, con la cotización del día. La moneda se cambia arriba.",
+    "confianza3Titulo": "Opiniones de compradores",
+    "confianza3": "Cada una sale en el idioma en que se escribió. Las de compra verificada llevan un sello."
   },
   "buscar": {
     "titulo": "Resultados",
@@ -299,7 +299,7 @@
     "horas": "{n, plural, one {# hora} other {# horas}}"
   },
   "pie": {
-    "lema": "Los tres mercados de la frontera, en una sola tienda.",
+    "lema": "Hecho en Ciudad del Este.",
     "comprar": "Comprar",
     "categorias": "Categorías",
     "proyecto": "El proyecto",
@@ -311,8 +311,8 @@
     "vender": "Panel del vendedor"
   },
   "error": {
-    "titulo": "Algo salió mal de nuestro lado",
-    "texto": "No pudimos cargar esta página. Probá de nuevo en unos segundos; si sigue igual, volvé al inicio.",
+    "titulo": "No pudimos cargar esta página",
+    "texto": "Probá de nuevo en unos segundos. Si sigue igual, volvé al inicio.",
     "reintentar": "Probar de nuevo",
     "noEncontradoTitulo": "No encontramos esa página",
     "noEncontradoTexto": "Puede que el enlace esté mal escrito o que el producto ya no se venda. Buscá lo que necesitás o volvé al inicio.",
@@ -586,12 +586,12 @@
     },
     "entrar": {
       "titulo": "Entrá a tu cuenta",
-      "porque1": "Tus pedidos, paso a paso",
-      "porque1Texto": "De la tienda a tu casa o al mostrador, con el comprobante en PDF.",
-      "porque2": "Devoluciones sin vueltas",
+      "porque1": "Seguí tus pedidos",
+      "porque1Texto": "Ves en qué paso va cada uno y bajás el comprobante.",
+      "porque2": "Pedí una devolución",
       "porque2Texto": "Hasta 7 días después de recibirlo, desde el mismo pedido.",
-      "porque3": "Tu opinión vale",
-      "porque3Texto": "Solo opinan quienes compraron: por eso las opiniones de Tríplice sirven.",
+      "porque3": "Opiná de lo que compraste",
+      "porque3Texto": "Solo puede opinar quien compró el producto y ya lo recibió.",
       "demoTitulo": "Entrá con la cuenta de prueba",
       "demoPersona": "Hernandarias · 4 pedidos",
       "demoTexto": "Tiene un pedido entregado hace 3 días (para opinar y pedir una devolución), uno en camino, uno recién confirmado y dos direcciones guardadas.",
@@ -833,10 +833,10 @@
       "consejoTitulo": "Lo que más te sube el número",
       "consejos": {
         "opiniones": "Revisá lo que dicen las opiniones de 1 a 3 estrellas: casi siempre es la misma queja.",
-        "a_tiempo": "Prometé las horas de preparación que de verdad cumplís: un plazo un poco más largo y cumplido vale más que uno corto y atrasado.",
+        "a_tiempo": "Prometé las horas de preparación que de verdad podés cumplir. Un plazo un poco más largo y cumplido suma más que uno corto y atrasado.",
         "devoluciones": "Probá los equipos antes de entregarlos y mostrá en las fotos lo que trae la caja.",
         "respondidas": "Respondé las preguntas pendientes: cada una cuenta.",
-        "respuesta": "Respondé las preguntas en la primera hora: para el comprador es la diferencia entre comprarte o irse."
+        "respuesta": "Respondé en la primera hora: hasta 1 hora vale 100 y después baja."
       }
     },
     "productos": {
@@ -1094,7 +1094,7 @@
       "volver": "Volver a mi cuenta"
     },
     "resumen": {
-      "titulo": "Lo que espera tu decisión",
+      "titulo": "Cómo está el sitio hoy",
       "bajada": "{fecha} · {n, plural, one {hay # cosa para revisar} other {hay # cosas para revisar}}.",
       "bajadaNada": "{fecha} · Nada pendiente: está todo al día.",
       "pendiente": "Para revisar",
@@ -1681,7 +1681,7 @@
     "dejarDeCompartir": "Dejar de compartir",
     "otroEnlace": "Generar otro enlace (el de ahora deja de funcionar)",
     "compartidaNota": "Quien lo abra ve el nombre de la lista, los productos con el precio de hoy y tu nombre corto (como en tus opiniones). No ve tu correo ni puede cambiar nada.",
-    "compartirNota": "Se crea un enlace imposible de adivinar. Quien lo abra ve la lista sin poder cambiarla, con tu nombre corto (como en tus opiniones). Podés dejar de compartirla cuando quieras.",
+    "compartirNota": "Se crea un enlace largo, difícil de adivinar. Quien lo abra ve la lista sin poder cambiarla, con tu nombre corto (como en tus opiniones). Podés dejar de compartirla cuando quieras.",
     "compartirBoton": "Crear enlace para compartir",
     "renombrar": "Cambiar el nombre",
     "nombreEtiqueta": "Nombre de la lista",

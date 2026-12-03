@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test'
 test('la raíz lleva al idioma del navegador', async ({ page }) => {
   await page.goto('/')
   await expect(page).toHaveURL(/\/es$/)
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Los tres mercados')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Tiendas de la frontera')
 })
 
 test('buscar con un error de tipeo, sugerir y abrir la ficha', async ({ page }) => {
@@ -61,7 +61,7 @@ test('cambiar a Brasil muestra reales, y el idioma cambia la URL', async ({ page
   await page.getByRole('dialog').getByLabel('Idioma').selectOption('pt')
   await page.getByRole('dialog').getByRole('button', { name: 'Ver precios en esta región' }).click()
   await expect(page).toHaveURL(/\/pt$/)
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Os três mercados')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Lojas da fronteira')
 })
 
 test('un producto que no existe explica qué hacer', async ({ page }) => {
