@@ -1,6 +1,6 @@
 {
   "meta": {
-    "titulo": "Tríplice · Tiendas de la frontera, con el precio en tu moneda",
+    "titulo": "Tríplice · Tiendas de la frontera, precios en tu moneda",
     "descripcion": "Tienda de prueba con locales de Ciudad del Este, Foz do Iguaçu y Puerto Iguazú. Ves cada precio en guaraníes, reales, pesos o dólares, con el impuesto de tu país.",
     "buscar": "Buscar productos",
     "resultadosPara": "{q}: resultados de búsqueda"
@@ -98,8 +98,8 @@
     "ultimas": "Últimas {n}"
   },
   "inicio": {
-    "titulo": "Comprá en tiendas de Ciudad del Este, Foz y Puerto Iguazú.",
-    "bajada": "Ves el precio en tu moneda, con el impuesto de tu país, y lo que opinan los que ya compraron.",
+    "titulo": "Tiendas de la frontera, precios en tu moneda.",
+    "bajada": "Locales de Ciudad del Este, Foz y Puerto Iguazú, con opiniones de gente que ya compró.",
     "comprasDesde": "Comprás desde",
     "comprarDesde": "Comprar desde",
     "ofertaDelDia": "La oferta más grande de hoy",
@@ -114,14 +114,14 @@
     "verCerca": "Ver más",
     "novedades": "Recién llegados",
     "verNovedades": "Ver novedades",
-    "tiendas": "Tiendas de la frontera",
+    "tiendas": "Las tiendas",
     "ventas": "{n} ventas en el año",
     "recomienda": "Reputación {n} %",
     "confianza": "Cómo funciona",
     "confianza1Titulo": "Comparás tiendas",
     "confianza1": "En la ficha de cada producto ves el precio, la reputación y la entrega de cada tienda.",
     "confianza2Titulo": "Precio en tu moneda",
-    "confianza2": "Guaraníes, reales, pesos o dólares, con la cotización del día. La cambiás arriba.",
+    "confianza2": "Guaraníes, reales, pesos o dólares, con la cotización del día. La moneda se cambia arriba.",
     "confianza3Titulo": "Opiniones de compradores",
     "confianza3": "Cada una sale en el idioma en que se escribió. Las de compra verificada llevan un sello."
   },
@@ -299,7 +299,7 @@
     "horas": "{n, plural, one {# hora} other {# horas}}"
   },
   "pie": {
-    "lema": "Precios de la frontera, en tu moneda.",
+    "lema": "Hecho en Ciudad del Este.",
     "comprar": "Comprar",
     "categorias": "Categorías",
     "proyecto": "El proyecto",
@@ -587,7 +587,7 @@
     "entrar": {
       "titulo": "Entrá a tu cuenta",
       "porque1": "Seguí tus pedidos",
-      "porque1Texto": "Ves en qué paso está cada uno y bajás el comprobante en PDF.",
+      "porque1Texto": "Ves en qué paso va cada uno y bajás el comprobante.",
       "porque2": "Pedí una devolución",
       "porque2Texto": "Hasta 7 días después de recibirlo, desde el mismo pedido.",
       "porque3": "Opiná de lo que compraste",
@@ -1094,7 +1094,7 @@
       "volver": "Volver a mi cuenta"
     },
     "resumen": {
-      "titulo": "Lo que hay que revisar",
+      "titulo": "Cómo está el sitio hoy",
       "bajada": "{fecha} · {n, plural, one {hay # cosa para revisar} other {hay # cosas para revisar}}.",
       "bajadaNada": "{fecha} · Nada pendiente: está todo al día.",
       "pendiente": "Para revisar",

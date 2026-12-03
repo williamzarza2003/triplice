@@ -98,8 +98,8 @@
     "ultimas": "Only {n} left"
   },
   "inicio": {
-    "titulo": "Shop at stores in Ciudad del Este, Foz and Puerto Iguazú.",
-    "bajada": "You see the price in your currency, with your country’s tax, and what other buyers say.",
+    "titulo": "Border stores, prices in your currency.",
+    "bajada": "Shops in Ciudad del Este, Foz and Puerto Iguazú, with reviews from people who bought there.",
     "comprasDesde": "Shopping from",
     "comprarDesde": "Shop from",
     "ofertaDelDia": "Today's biggest deal",
@@ -114,14 +114,14 @@
     "verCerca": "See more",
     "novedades": "Just arrived",
     "verNovedades": "See what's new",
-    "tiendas": "Border stores",
+    "tiendas": "The stores",
     "ventas": "{n} sales this year",
     "recomienda": "Reputation {n}%",
     "confianza": "How it works",
     "confianza1Titulo": "Compare stores",
     "confianza1": "On each product page you see the price, rating and delivery time of each store.",
     "confianza2Titulo": "Price in your currency",
-    "confianza2": "Guaraníes, reais, pesos or dollars, at today’s rate. You can change it at the top.",
+    "confianza2": "Guaraníes, reais, pesos or dollars, at today’s rate. You change the currency at the top.",
     "confianza3Titulo": "Reviews from buyers",
     "confianza3": "Each review is shown in the language it was written in. Verified purchases have a badge."
   },
@@ -299,7 +299,7 @@
     "horas": "{n, plural, one {# hour} other {# hours}}"
   },
   "pie": {
-    "lema": "Border prices, in your currency.",
+    "lema": "Made in Ciudad del Este.",
     "comprar": "Shop",
     "categorias": "Categories",
     "proyecto": "The project",
@@ -587,7 +587,7 @@
     "entrar": {
       "titulo": "Sign in to your account",
       "porque1": "Follow your orders",
-      "porque1Texto": "See what step each order is at and download the PDF receipt.",
+      "porque1Texto": "See what step each order is at and download the receipt.",
       "porque2": "Ask for a return",
       "porque2Texto": "Up to 7 days after you get it, from the same order.",
       "porque3": "Review what you bought",
@@ -1094,7 +1094,7 @@
       "volver": "Back to my account"
     },
     "resumen": {
-      "titulo": "What needs a review",
+      "titulo": "How the site is doing today",
       "bajada": "{fecha} · {n, plural, one {# thing to review} other {# things to review}}.",
       "bajadaNada": "{fecha} · Nothing pending: you're all caught up.",
       "pendiente": "To review",
