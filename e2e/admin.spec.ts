@@ -39,7 +39,7 @@ test('aprobar una tienda, ocultar una reseña y ver los cambios en el sitio', as
   await expect(page.getByRole('heading', { level: 1, name: 'No encontramos esa página' })).toBeVisible()
 
   await entrarComoAdmin(page)
-  await expect(page.getByRole('heading', { level: 1, name: 'Lo que espera tu decisión' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Lo que hay que revisar' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Cotización del día' })).toBeVisible()
   await expect(page.getByText(/tiendas? esperan? aprobación/)).toBeVisible()
 

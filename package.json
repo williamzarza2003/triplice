@@ -2,7 +2,7 @@
   "name": "triplice",
   "private": true,
   "version": "0.1.0",
-  "description": "Tríplice: marketplace de la triple frontera (Next.js + Supabase).",
+  "description": "Tríplice: tienda de prueba con varios vendedores de Ciudad del Este, Foz y Puerto Iguazú (Next.js + Supabase).",
   "type": "module",
   "scripts": {
     "dev": "next dev",
