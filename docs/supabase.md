@@ -149,3 +149,25 @@ abre su cuenta (como en la vista previa).
 
 El seed suma 640 pedidos de dos productos ("canastas": el celular y su cargador, el termo y la vajilla…) para que
 "comprados juntos" tenga datos desde el primer día.
+
+## 8. Respaldo y vuelta atrás
+
+**Vuelta atrás.** Si algo sale mal con Supabase, borrá `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+del hosting y volvé a desplegar: la web vuelve a la base embebida, con los datos de demostración. No se pierde nada del
+proyecto de Supabase. Lo que se haya cargado mientras estuvo conectado (pedidos, opiniones, cuentas) queda allá y no se
+ve en la base embebida.
+
+**Respaldo.** El plan gratuito no guarda copias para restaurar. Antes de correr una migración nueva sobre un proyecto
+con datos que importen, sacá una copia desde tu PC (esquema y datos, en dos archivos fuera del repo):
+
+```powershell
+npx -y supabase db dump --db-url $env:SUPABASE_DB_URL -f ..\respaldo-triplice-esquema.sql
+```
+```powershell
+npx -y supabase db dump --db-url $env:SUPABASE_DB_URL --data-only -f ..\respaldo-triplice-datos.sql
+```
+
+El comando `db dump` usa Docker. Sin Docker, `pg_dump` con la misma cadena de conexión hace lo mismo. La copia tiene
+datos de usuarios: no la subas a git.
+
+**Plan gratuito.** Un proyecto sin uso se pausa a la semana; se reactiva a mano desde el panel.
