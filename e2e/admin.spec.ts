@@ -67,7 +67,7 @@ test('aprobar una tienda, ocultar una reseña y ver los cambios en el sitio', as
   await expect(page.getByRole('row').filter({ hasText: resena }).filter({ hasText: 'Mirta Giménez' })).toContainText('Publicidad o spam')
 })
 
-test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en una ficha', async ({ page, context }, info) => {
+test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en la búsqueda', async ({ page, context }, info) => {
   test.setTimeout(240_000)
   await entrarComoAdmin(page)
   await page.goto('/es/admin/cotizaciones')
@@ -87,7 +87,21 @@ test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en una f
     return
   }
 
-  // en el escritorio: +8 % al peso, se confirma y se ve en la ficha del termo de Mate y Guampa (US$ 23,90, IVA 21 %)
+  // en el escritorio: +8 % al peso. El control es la tarjeta del termo de Mate y Guampa (US$ 23,90, IVA 21 %) en la
+  // búsqueda: antes de guardar tiene que mostrar el monto exacto con la cotización vigente
+  await context.addCookies([
+    { name: 'triplice_region', value: 'AR', domain: 'localhost', path: '/' },
+    { name: 'triplice_moneda', value: 'ARS', domain: 'localhost', path: '/' },
+  ])
+  const busqueda = '/es/buscar?q=termo+de+acero+pico+cebador'
+  const tarjeta = page.getByRole('article')
+    .filter({ has: page.locator('a[href$="/p/termo-de-acero-1-l-con-pico-cebador-mate-y-guampa"]') })
+    .locator('.precio')
+  const monto = (ars: number) => formatear(precioFinal(2390, 0.21, 'ARS', { PYG: 7350, BRL: 5.45, ARS: ars }), 'ARS')
+  await page.goto(busqueda)
+  await expect(tarjeta).toContainText(monto(original))
+  await page.goto('/es/admin/cotizaciones')
+
   const nuevo = Math.round(original * 1.08)
   await ars.fill(String(nuevo))
   await page.getByRole('button', { name: 'Revisar antes de guardar' }).click()
@@ -104,17 +118,13 @@ test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en una f
     await expect(page.getByText('Listo: Mate y Guampa ya se ve en el sitio.')).toBeVisible()
   }
 
-  await context.addCookies([
-    { name: 'triplice_region', value: 'AR', domain: 'localhost', path: '/' },
-    { name: 'triplice_moneda', value: 'ARS', domain: 'localhost', path: '/' },
-  ])
-  // las fichas que se arman a pedido toman la cotización nueva cuando vence su caché (alrededor de un minuto: ver
-  // precioCambio() en app/[idioma]/[mercado]/admin/acciones.ts); se recarga hasta verla
-  const esperado = formatear(precioFinal(2390, 0.21, 'ARS', { PYG: 7350, BRL: 5.45, ARS: nuevo }), 'ARS')
+  // los resultados de la búsqueda se invalidan al instante con updateTag('cotizaciones'). La ficha armada a pedido toma
+  // la cotización nueva recién al vencer su caché (hasta una hora: ver precioCambio() en
+  // app/[idioma]/[mercado]/admin/acciones.ts), así que acá no se espera a la ficha
   await expect(async () => {
-    await page.goto('/es/p/termo-de-acero-1-l-con-pico-cebador-mate-y-guampa')
-    await expect(page.getByText(esperado).first()).toBeVisible({ timeout: 2_000 })
-  }).toPass({ timeout: 150_000, intervals: [5_000] })
+    await page.goto(busqueda)
+    await expect(tarjeta).toContainText(monto(nuevo), { timeout: 2_000 })
+  }).toPass({ timeout: 30_000, intervals: [2_000] })
 
   // se deja como estaba (también con el aviso: vuelve más de 5 %)
   await context.clearCookies({ name: 'triplice_region' })

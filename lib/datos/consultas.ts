@@ -1,5 +1,5 @@
 // Consultas cacheadas ('use cache'). En la fase 1 el catálogo solo se lee, así que se cachea por horas;
-// las cotizaciones, por menos tiempo. Cuando lleguen el panel del vendedor y el admin (fases 4 y 5), cada
+// las cotizaciones también (ver cotizaciones()). Cuando lleguen el panel del vendedor y el admin (fases 4 y 5), cada
 // cambio va a invalidar su etiqueta con updateTag.
 import { cacheLife, cacheTag } from 'next/cache'
 import type { Idioma } from '../i18n/idiomas'
@@ -7,9 +7,16 @@ import type { Region } from '../region'
 import { rpc } from './fuente'
 import type { Busqueda, CategoriaArbol, Cotizaciones, Ficha, FiltrosBusqueda, Inicio, Sugerencias, TiendaDatos } from './tipos'
 
+/**
+ * Cotizaciones vigentes. Caché de horas (antes, minutos): contexto() las lee en cada página, y con una caché de un
+ * minuto cada visita pasada esa marca regeneraba la página y, con la instancia fría, arrancaba la base embebida
+ * (varios segundos de CPU). El cambio de cotización del admin sigue siendo inmediato donde hay etiqueta
+ * (updateTag('cotizaciones')); las fichas armadas a pedido
+ * toman la nueva cuando vence su caché (pasada la hora, la primera visita aún ve la anterior y dispara el rearmado).
+ */
 export async function cotizaciones() {
   'use cache'
-  cacheLife('minutes')
+  cacheLife('hours')
   cacheTag('cotizaciones')
   const c = await rpc<Cotizaciones>('cotizaciones_vigentes')
   return { ...c, tasas: { PYG: Number(c.tasas.PYG), BRL: Number(c.tasas.BRL), ARS: Number(c.tasas.ARS) } }

@@ -97,7 +97,7 @@ Una tienda online con varios vendedores, como Mercado Libre pero chica: los loca
 - **Fotos hechas en Blender, sin bancos de imágenes.** 38 modelos propios (`herramientas/fotos/modelar.py`) y unos 190 modelos CC0 de Poly Haven, todos fotografiados en el mismo estudio.
 - **Accesibilidad.** El buscador se usa con teclado, los filtros andan sin JavaScript, el foco se ve, el contraste es AA y se respeta `prefers-reduced-motion`.
 
-Más detalle en [`docs/arquitectura.md`](docs/arquitectura.md).
+Más detalle en [`docs/arquitectura.md`](docs/arquitectura.md). Consumo de CPU en producción: [`docs/consumo.md`](docs/consumo.md).
 
 ## Cómo correrlo
 
@@ -164,6 +164,7 @@ npm run fotos:web                     # WebP en 240, 480 y 800 px
 - **Money as whole numbers.** The database stores US dollar cents. Taxes, currency, rounding, coupons and shipping are in small tested modules. The browser never calculates an amount.
 - **Stripe test mode only.** A `sk_live_…` key is rejected. The webhook checks the signature.
 - **No stock photos.** 38 models made by me and about 190 CC0 models from Poly Haven, all photographed in Blender.
+- **Server cost.** Why production burned CPU and what changed: [`docs/consumo.md`](docs/consumo.md) (Spanish).
 - **Lighthouse (local production build):** 100 in all four categories on desktop. On mobile, 100 in Accessibility, Best Practices and SEO, and 93 to 96 in Performance (search: 90 to 94).
 
 ### How to run it

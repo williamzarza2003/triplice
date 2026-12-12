@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const { idioma } = await contexto()
   const t = await getTranslations({ locale: idioma, namespace: 'meta' })
   // los resultados de búsqueda no se indexan (las categorías sí)
-  return { title: t('buscar'), robots: { index: false, follow: true } }
+  return { title: t('buscar'), robots: { index: false, follow: false } }
 }
 
 export default function Buscar({ searchParams }: PageProps<'/[idioma]/[mercado]/buscar'>) {

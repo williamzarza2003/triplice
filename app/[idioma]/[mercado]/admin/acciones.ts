@@ -36,7 +36,7 @@ function con(url: string, extra: Record<string, string>, ancla?: string) {
  * Cambió algo que entra en TODOS los precios (cotización o impuesto): se invalidan las etiquetas que leen
  * contexto() y la búsqueda. Ojo (lo encontró e2e/admin.spec.ts): las fichas que se arman a pedido parten del armado
  * del build, que trae guardada la cotización de ese momento sin su etiqueta, así que esas toman la nueva cuando vence
- * su caché (cacheLife 'minutes' de cotizaciones(): alrededor de un minuto). revalidatePath del layout las rearmaba,
+ * su caché (cacheLife 'hours' de cotizaciones(): vence a la hora y se rearma en segundo plano en la visita siguiente; se eligió así para no regenerar páginas cada minuto y gastar CPU del servidor). revalidatePath del layout las rearmaba,
  * pero el rearmado de la ficha falla (el encabezado usa usePathname fuera de Suspense) y devolvía 500: no se usa.
  */
 function precioCambio() {
