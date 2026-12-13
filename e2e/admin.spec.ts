@@ -87,6 +87,16 @@ test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en la b�
     return
   }
 
+  // la tienda la aprueba la otra prueba del escritorio; si todavía no, se aprueba acá
+  await page.goto('/es/admin/tiendas')
+  // la lista llega por streaming: sin esperarla, count() daría 0 y la tienda quedaría pendiente
+  await page.waitForLoadState('networkidle')
+  const aprobar = page.getByRole('button', { name: 'Aprobar Mate y Guampa' })
+  if (await aprobar.count()) {
+    await aprobar.click()
+    await expect(page.getByText('Listo: Mate y Guampa ya se ve en el sitio.')).toBeVisible()
+  }
+
   // en el escritorio: +8 % al peso. El control es la tarjeta del termo de Mate y Guampa (US$ 23,90, IVA 21 %) en la
   // búsqueda: antes de guardar tiene que mostrar el monto exacto con la cotización vigente
   await context.addCookies([
@@ -109,14 +119,6 @@ test('cotización: vista previa, aviso de más de 5 % y el precio nuevo en la b�
   await expect(page.getByRole('alert').filter({ hasText: 'más de 5 %' })).toBeVisible()
   await page.getByRole('button', { name: 'Está bien, guardar igual' }).click()
   await expect(page.getByText('Listo: los precios del sitio ya se calculan con la cotización nueva.')).toBeVisible()
-
-  // la tienda la aprueba la otra prueba del escritorio; si todavía no, se aprueba acá
-  await page.goto('/es/admin/tiendas')
-  const aprobar = page.getByRole('button', { name: 'Aprobar Mate y Guampa' })
-  if (await aprobar.count()) {
-    await aprobar.click()
-    await expect(page.getByText('Listo: Mate y Guampa ya se ve en el sitio.')).toBeVisible()
-  }
 
   // los resultados de la búsqueda se invalidan al instante con updateTag('cotizaciones'). La ficha armada a pedido toma
   // la cotización nueva recién al vencer su caché (hasta una hora: ver precioCambio() en
